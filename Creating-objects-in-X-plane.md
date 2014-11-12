@@ -13,7 +13,7 @@ Using sketchup
 
 use as any other object. 
 
-* i am just figuring this out, I may be way off.. but i got this much working...
+* I am just figuring this out, I may be way off.. but already got this much working...
 
 
 
