@@ -7,6 +7,8 @@ https://www.youtube.com/watch?v=Wph4HJ0k8z8
 * copy it to xplane dir (I just put it on the dinamic dir ) 
 * add the export statement on the library.txt file 
 
+>I put file at : X-Plane 11/Resources/default scenery/sim objects/  because that is where the baloon was.. i neeed to put it on the plugin directory ..
+
 `EXPORT lib/dynamic/test_cloud.obj               dynamic/test_cloud.objEXPORT lib/dynamic/test_cloud.obj               dynamic/test_cloud.obj`
 
 Update your code to show it .
